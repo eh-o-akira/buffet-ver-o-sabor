@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ver-o-Sabor — Buffet & Gastronomia</title>
+  <link rel="icon" type="image/png" href="/1775868007.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-logo">Ver-o-Sabor</div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       NAVEGAÇÃO
+  ══════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Ver-o-Sabor</a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#depoimentos">Clientes</a></li>
+      <li><a href="#contato" class="nav-cta">Reservar</a></li>
+    </ul>
+    <div class="burger" id="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#sobre"        onclick="closeMobile()">Sobre</a>
+    <a href="#cardapio"     onclick="closeMobile()">Cardápio</a>
+    <a href="#eventos"      onclick="closeMobile()">Eventos</a>
+    <a href="#depoimentos"  onclick="closeMobile()">Clientes</a>
+    <a href="#contato"      onclick="closeMobile()">Contato</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-texture"></div>
+
+    <svg class="hero-leaf hero-leaf-1" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 280 C100 280 20 200 10 120 C0 40 80 10 100 10 C120 10 200 40 190 120 C180 200 100 280 100 280Z" fill="#2d6a4f"/>
+      <path d="M100 280 C100 280 100 150 100 10" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+    </svg>
+    <svg class="hero-leaf hero-leaf-2" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 280 C100 280 20 200 10 120 C0 40 80 10 100 10 C120 10 200 40 190 120 C180 200 100 280 100 280Z" fill="#2d6a4f"/>
+      <path d="M100 280 C100 280 100 150 100 10" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+    </svg>
+
+    <p class="hero-tag">Buffet &amp; Gastronomia Paraense</p>
+    <h1 class="hero-title">Ver-o-<em>Sabor</em></h1>
+    <p class="hero-subtitle">Onde cada refeição conta uma história da Amazônia</p>
+    <div class="hero-btns">
+      <a href="#cardapio" class="btn-primary">Ver Cardápio</a>
+      <a href="#contato"  class="btn-outline">Solicitar Orçamento</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SOBRE
+  ══════════════════════════════════════ -->
+  <section id="sobre">
+    <div class="sobre-visual reveal-left">
+      <div class="sobre-img-frame">
+        <div class="sobre-img-placeholder">
+          <!-- Substitua por: <img src="sua-foto.jpg" style="width:100%;height:100%;object-fit:cover"> -->
+          <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1">
+            <rect x="3" y="3" width="20" height="20" rx="2"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <path d="M21 15l-5-5L5 21"/>
+          </svg>
+          <img src="/prototipo1.png" style="width:99%;height:1000%;object-fit:cover">
+        </div>
+      </div>
+      <div class="sobre-badge">
+        <span class="num">10+</span>
+        <span class="txt">anos</span>
+      </div>
+    </div>
+
+    <div class="sobre-content reveal-right">
+      <span class="section-label">Nossa História</span>
+      <h2 class="section-title">Sabores que <em>nascem</em> da floresta</h2>
+      <p class="section-text">
+        O Ver-o-Sabor nasceu do amor pela culinária paraense e pelo desejo de levar a riqueza da Amazônia para mesas especiais. Com mais de uma década de experiência, transformamos eventos em experiências gastronômicas inesquecíveis.
+      </p>
+      <p class="section-text">
+        Cada prato é preparado com ingredientes selecionados, muitos deles provenientes diretamente de produtores locais, preservando a autenticidade e o frescor que só a nossa região oferece.
+      </p>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">🌿</div>
+          <div>
+            <h4>Ingredientes Locais</h4>
+            <p>Direto dos produtores paraenses</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">👨‍🍳</div>
+          <div>
+            <h4>Chefs Especializados</h4>
+            <p>Equipe treinada e apaixonada</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">✨</div>
+          <div>
+            <h4>Personalização Total</h4>
+            <p>Cardápio adaptado ao seu evento</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🏆</div>
+          <div>
+            <h4>Qualidade Garantida</h4>
+            <p>Padrão cinco estrelas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CARDÁPIO — LIVRO INTERATIVO
+  ══════════════════════════════════════ -->
+  <section id="cardapio">
+    <div class="cardapio-header reveal">
+      <span class="section-label">Gastronomia</span>
+      <h2 class="section-title">Nosso <em>Cardápio</em></h2>
+      <p class="cardapio-sub">Folheie e descubra nossos pratos</p>
+    </div>
+
+    <div class="book-tabs reveal" id="bookTabs">
+      <button class="book-tab active" onclick="goToPage(0)">Entradas</button>
+      <button class="book-tab"        onclick="goToPage(1)">Pratos Principais</button>
+      <button class="book-tab"        onclick="goToPage(2)">Sobremesas</button>
+      <button class="book-tab"        onclick="goToPage(3)">Bebidas</button>
+    </div>
+
+    <div class="book-container reveal">
+      <div class="book" id="book">
+
+        <!-- Capa -->
+        <div class="book-cover" id="page-cover">
+          <div class="cover-deco"></div>
+          <h2>Cardápio Ver-o-Sabor</h2>
+          <p class="cover-sub">Belém do Pará · 2024</p>
+          <div class="cover-deco"></div>
+        </div>
+
+        <!-- Página 0: Entradas -->
+        <div class="book-page" id="page-0">
+          <div class="page-inner">
+            <div class="page-side" data-num="1">
+              <p class="page-category">Para começar</p>
+              <h3 class="page-title">Entradas Frias</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Camarão ao Molho de Tucupi</p>
+                  <p class="item-desc">Camarão fresco, tucupi reduzido, jambu e coentro</p>
+                </div>
+                <span class="item-price">R$ 38</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Carpaccio de Pirarucu</p>
+                  <p class="item-desc">Fatias finas marinadas, alcaparras e azeite extra virgem</p>
+                </div>
+                <span class="item-price">R$ 42</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Bolinho de Tambaqui</p>
+                  <p class="item-desc">Croquete cremoso com ervas amazônicas</p>
+                </div>
+                <span class="item-price">R$ 28</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Tábua Paraense</p>
+                  <p class="item-desc">Queijo de coalho, castanhas, mel e frutas regionais</p>
+                </div>
+                <span class="item-price">R$ 55</span>
+              </div>
+            </div>
+            <div class="page-side" data-num="2">
+              <p class="page-category">Para começar</p>
+              <h3 class="page-title">Entradas Quentes</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Caldo de Tacacá</p>
+                  <p class="item-desc">Tradicional, com camarão seco, jambu e tucupi</p>
+                </div>
+                <span class="item-price">R$ 24</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Pastéis de Queijo Marajoara</p>
+                  <p class="item-desc">Massa crocante, recheio cremoso, geleia de cupuaçu</p>
+                </div>
+                <span class="item-price">R$ 32</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Creme de Açaí com Camarão</p>
+                  <p class="item-desc">Açaí levemente temperado, camarão grelhado</p>
+                </div>
+                <span class="item-price">R$ 36</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Mini Maniçoba</p>
+                  <p class="item-desc">Versão petisco da iguaria paraense com farofa</p>
+                </div>
+                <span class="item-price">R$ 29</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Página 1: Pratos Principais -->
+        <div class="book-page" id="page-1">
+          <div class="page-inner">
+            <div class="page-side" data-num="3">
+              <p class="page-category">Prato Principal</p>
+              <h3 class="page-title">Da Floresta</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Pato no Tucupi</p>
+                  <p class="item-desc">Pato assado lentamente, molho de tucupi, jambu</p>
+                </div>
+                <span class="item-price">R$ 85</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Tambaqui Assado na Folha</p>
+                  <p class="item-desc">Inteiro, marinado com ervas, farinha d'água</p>
+                </div>
+                <span class="item-price">R$ 98</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Filé de Pirarucu Grelhado</p>
+                  <p class="item-desc">Cama de pirão de leite, vinagrete de cupuaçu</p>
+                </div>
+                <span class="item-price">R$ 92</span>
+              </div>
+            </div>
+            <div class="page-side" data-num="4">
+              <p class="page-category">Prato Principal</p>
+              <h3 class="page-title">Da Terra</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Maniçoba Completa</p>
+                  <p class="item-desc">7 dias de preparo, servida com farinha e molho</p>
+                </div>
+                <span class="item-price">R$ 75</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Pernil com Açaí</p>
+                  <p class="item-desc">Carnes desfiadas, caldo de açaí, farofa de castanha</p>
+                </div>
+                <span class="item-price">R$ 79</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Risoto de Pupunha</p>
+                  <p class="item-desc">Arroz arbóreo, creme de pupunha, camarões salteados</p>
+                </div>
+                <span class="item-price">R$ 72</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Opção Vegetariana</p>
+                  <p class="item-desc">Moqueca de palmito, leite de coco, pimenta-de-cheiro</p>
+                </div>
+                <span class="item-price">R$ 58</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Página 2: Sobremesas -->
+        <div class="book-page" id="page-2">
+          <div class="page-inner">
+            <div class="page-side" data-num="5">
+              <p class="page-category">Para adoçar</p>
+              <h3 class="page-title">Sobremesas</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Mousse de Cupuaçu</p>
+                  <p class="item-desc">Leve e aerado, calda de maracujá, crocante</p>
+                </div>
+                <span class="item-price">R$ 22</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Sorvete de Açaí Artesanal</p>
+                  <p class="item-desc">Com granola amazônica e mel silvestre</p>
+                </div>
+                <span class="item-price">R$ 18</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Pudim de Leite Marajoara</p>
+                  <p class="item-desc">Leite do Marajó, calda de caramelo e bacuri</p>
+                </div>
+                <span class="item-price">R$ 24</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Torta de Castanha do Pará</p>
+                  <p class="item-desc">Crocante, ganache escuro e flor de sal</p>
+                </div>
+                <span class="item-price">R$ 28</span>
+              </div>
+            </div>
+            <div class="page-side" data-num="6">
+              <p class="page-category">Para adoçar</p>
+              <h3 class="page-title">Especial do Chef</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Cheesecake de Taperebá</p>
+                  <p class="item-desc">Base de castanha, creme suave, geleia ácida</p>
+                </div>
+                <span class="item-price">R$ 30</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Petit Gâteau de Cacau Amazônico</p>
+                  <p class="item-desc">Cacau 70%, centro cremoso, sorvete de baunilha</p>
+                </div>
+                <span class="item-price">R$ 34</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Canjica com Açaí</p>
+                  <p class="item-desc">Milho cremoso, cobertura de açaí, coco</p>
+                </div>
+                <span class="item-price">R$ 20</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Página 3: Bebidas -->
+        <div class="book-page" id="page-3">
+          <div class="page-inner">
+            <div class="page-side" data-num="7">
+              <p class="page-category">Para beber</p>
+              <h3 class="page-title">Bebidas Regionais</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Suco de Cupuaçu</p>
+                  <p class="item-desc">Natural, cremoso, sem adição de açúcar</p>
+                </div>
+                <span class="item-price">R$ 14</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Vitamina de Bacuri</p>
+                  <p class="item-desc">Bacuri, leite de coco, levemente adoçado</p>
+                </div>
+                <span class="item-price">R$ 16</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Chá Gelado de Ervas da Mata</p>
+                  <p class="item-desc">Blend aromático com erva-cidreira e capim-limão</p>
+                </div>
+                <span class="item-price">R$ 12</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Água de Coco Natural</p>
+                  <p class="item-desc">Servida na própria fruta</p>
+                </div>
+                <span class="item-price">R$ 10</span>
+              </div>
+            </div>
+            <div class="page-side" data-num="8">
+              <p class="page-category">Para beber</p>
+              <h3 class="page-title">Drinks &amp; Especiais</h3>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Caipirinha de Açaí</p>
+                  <p class="item-desc">Cachaça artesanal, açaí, limão tahiti</p>
+                </div>
+                <span class="item-price">R$ 28</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Drinque de Cupuaçu com Gin</p>
+                  <p class="item-desc">Gin botânico, licor de cupuaçu, tônica</p>
+                </div>
+                <span class="item-price">R$ 32</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Vinho da Casa</p>
+                  <p class="item-desc">Taça selecionada pelo sommelier</p>
+                </div>
+                <span class="item-price">R$ 24</span>
+              </div>
+              <div class="menu-item">
+                <div class="item-info">
+                  <p class="item-name">Café Paraense</p>
+                  <p class="item-desc">Grão especial do Sul do Pará, espresso ou filtrado</p>
+                </div>
+                <span class="item-price">R$ 9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.book -->
+
+      <div class="book-nav">
+        <button class="book-btn" id="prevBtn" onclick="prevPage()" disabled>&#8592;</button>
+        <span class="page-indicator" id="pageIndicator">Entradas</span>
+        <button class="book-btn" id="nextBtn" onclick="nextPage()">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EVENTOS
+  ══════════════════════════════════════ -->
+  <section id="eventos">
+    <div class="eventos-bg"></div>
+    <div class="eventos-inner">
+      <div class="eventos-header reveal">
+        <span class="section-label eventos-label">O que oferecemos</span>
+        <h2 class="section-title eventos-title">Eventos <em>Inesquecíveis</em></h2>
+      </div>
+      <div class="eventos-grid">
+        <div class="evento-card reveal">
+          <div class="evento-icon">💍</div>
+          <h3>Casamentos</h3>
+          <p>Do coquetel à recepção, criamos menus sob medida para o dia mais especial. Cada detalhe pensado com carinho e sofisticação.</p>
+          <span class="evento-tag">Personalizado</span>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🎂</div>
+          <h3>Aniversários</h3>
+          <p>Festas de todos os tamanhos com serviço completo, desde buffet executivo até celebrações íntimas e exclusivas.</p>
+          <span class="evento-tag">Qualquer porte</span>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🏢</div>
+          <h3>Corporativos</h3>
+          <p>Coffee breaks, almoços executivos e confraternizações com a elegância e praticidade que sua empresa merece.</p>
+          <span class="evento-tag">Empresarial</span>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🎓</div>
+          <h3>Formaturas</h3>
+          <p>Celebre essa conquista com um buffet que combina tradição e modernidade, da entrada à sobremesa.</p>
+          <span class="evento-tag">Especial</span>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🍽️</div>
+          <h3>Jantares Privativos</h3>
+          <p>Experiência gastronômica exclusiva para grupos pequenos, com menu degustação e chef à disposição.</p>
+          <span class="evento-tag">Exclusivo</span>
+        </div>
+        <div class="evento-card reveal">
+          <div class="evento-icon">🌿</div>
+          <h3>Eventos Temáticos</h3>
+          <p>Feijoadas, festival do açaí, noites amazônicas — criamos experiências culturais únicas e memoráveis.</p>
+          <span class="evento-tag">Temático</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       DEPOIMENTOS
+  ══════════════════════════════════════ -->
+  <section id="depoimentos">
+    <div class="depo-inner">
+      <div class="depo-header reveal">
+        <span class="section-label">O que dizem</span>
+        <h2 class="section-title">Nossos <em>Clientes</em></h2>
+      </div>
+      <div class="depo-grid">
+        <div class="depo-card reveal">
+          <span class="depo-quote">"</span>
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">O pato no tucupi do meu casamento foi o tema da conversa por semanas. Qualidade impecável e serviço que superou todas as expectativas.</p>
+          <div class="depo-author">
+            <div class="depo-avatar">AM</div>
+            <div>
+              <h5>Ana &amp; Marcos</h5>
+              <span>Casamento — Belém, 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="depo-card reveal">
+          <span class="depo-quote">"</span>
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">Contratei para a confraternização da empresa e todos ficaram impressionados. Profissionalismo do início ao fim, comida extraordinária.</p>
+          <div class="depo-author">
+            <div class="depo-avatar">RC</div>
+            <div>
+              <h5>Rafael Costa</h5>
+              <span>Evento Corporativo</span>
+            </div>
+          </div>
+        </div>
+        <div class="depo-card reveal">
+          <span class="depo-quote">"</span>
+          <div class="depo-stars">★★★★★</div>
+          <p class="depo-text">A maniçoba estava perfeita, autêntica como a da vovó! Os convidados do Sul nem acreditavam que comida paraense podia ser tão refinada.</p>
+          <div class="depo-author">
+            <div class="depo-avatar">JS</div>
+            <div>
+              <h5>Julia Santos</h5>
+              <span>Aniversário de 15 anos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTATO
+  ══════════════════════════════════════ -->
+  <section id="contato">
+    <div class="contato-inner">
+
+      <!-- Informações -->
+      <div class="contato-info reveal-left">
+        <span class="section-label">Fale conosco</span>
+        <h2 class="section-title">Vamos criar algo <em>especial</em> juntos</h2>
+        <p class="section-text">Entre em contato para solicitar um orçamento personalizado ou tirar dúvidas sobre nossos serviços.</p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Localização</h4>
+              <!-- EDITE ABAIXO -->
+              <p>Belém, Pará — Brasil</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Telefone / WhatsApp</h4>
+              <!-- EDITE o número -->
+              <a href="https://wa.me/5591981485095" target="_blank">(91) 9 8148-5095</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h4>E-mail</h4>
+              <!-- EDITE o e-mail -->
+             <a href="mailto:buffetver.o.sabor@gmail.com">buffetver.o.sabor@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Atendimento</h4>
+              <p>Seg–Sex: 9h–18h · Sáb: 9h–14h</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Redes sociais — EDITE OS LINKS -->
+        <div class="social-links">
+          <a href="https://www.instagram.com/buffetverosaboreventos/" class="social-link" target="_blank" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com/SEU_USUARIO" class="social-link" target="_blank" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+            </svg>
+          </a>
+          <a href="https://tiktok.com/@SEU_USUARIO" class="social-link" target="_blank" title="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.01a8.16 8.16 0 004.77 1.52V7.1a4.85 4.85 0 01-1-.41z"/>
+            </svg>
+          </a>
+          <a href="https://.me/5591981485095" class="social-link" target="_blank" title="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Formulário -->
+      <div class="reveal-right">
+        <form class="contato-form" id="contatoForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome</label>
+              <input type="text" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+              <label>Telefone</label>
+              <input type="tel" placeholder="(91) 9 8148-5095">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Tipo de Evento</label>
+            <select>
+              <option value="">Selecione...</option>
+              <option>Casamento</option>
+              <option>Aniversário</option>
+              <option>Corporativo</option>
+              <option>Formatura</option>
+              <option>Jantar Privativo</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Data do Evento</label>
+              <input type="date">
+            </div>
+            <div class="form-group">
+              <label>Nº de Convidados</label>
+              <input type="number" placeholder="Ex: 100">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea rows="4" placeholder="Conte-nos sobre seu evento..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Enviar Solicitação →</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">Ver-o-Sabor</a>
+          <p>Buffet &amp; Gastronomia Paraense. Transformando eventos em experiências únicas com os sabores autênticos da Amazônia.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#eventos">Eventos</a></li>
+            <li><a href="#depoimentos">Clientes</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#">Casamentos</a></li>
+            <li><a href="#">Corporativo</a></li>
+            <li><a href="#">Aniversários</a></li>
+            <li><a href="#">Formaturas</a></li>
+            <li><a href="#">Temáticos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Redes Sociais</h4>
+          <ul>
+            <!-- EDITE OS LINKS -->
+            <li><a href="https://www.instagram.com/buffetverosaboreventos/"  target="_blank">Instagram</a></li>
+            <li><a href="https://facebook.com/SEU_USUARIO"   target="_blank">Facebook</a></li>
+            <li><a href="https://tiktok.com/@SEU_USUARIO"    target="_blank">TikTok</a></li>
+            <li><a href="https://wa.me/5591981485095"         target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Ver-o-Sabor. Todos os direitos reservados.</p>
+        <p>Belém, Pará — Brasil 🌿</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <!-- EDITE o número -->
+  <a href="https://wa.me/5591981485095" class="wpp-float" target="_blank" title="Fale no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
